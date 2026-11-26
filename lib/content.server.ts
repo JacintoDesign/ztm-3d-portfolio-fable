@@ -59,7 +59,7 @@ export function loadContent(): Content {
       location: field(intro, 'Location'),
       stats,
       panels,
-      courses: [course('Now Panel'), course('Foundational Course Panel')].filter((c): c is CoursePanel => !!c),
+      courses: [course('Latest Course Panel'), course('Now Panel'), course('Foundational Course Panel')].filter((c): c is CoursePanel => !!c),
     },
     projects,
     contact: { heading: field(contact, 'Heading'), supporting: field(contact, 'Supporting'), location: field(contact, 'Location'), channels },

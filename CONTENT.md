@@ -44,6 +44,22 @@ I'm dedicated to creating high-quality, affordable courses that help students bu
 
 ---
 
+## Latest Course Panel
+
+**Label:** Latest course
+
+**Title:** Agentic Engineering Bootcamp: Real Skills for the Age of Agentic AI
+
+**Blurb:** Direct AI agents in Claude, Cursor, ChatGPT and Antigravity to
+plan, build, test and ship real software — from agent-ready specs to
+reviewing AI-written code.
+
+**URL:** https://academy.zerotomastery.io/a/aff_cd1sqkvg/external?affcode=441520_7lacw2wa
+
+**Link label:** View the course
+
+---
+
 ## Foundational Course Panel
 
 **Label:** Foundational course
@@ -51,8 +67,7 @@ I'm dedicated to creating high-quality, affordable courses that help students bu
 **Title:** The Vibe Coding Bootcamp: Become an AI-Augmented Developer
 
 **Blurb:** An AI-first path into tech — master Cursor, Copilot, Claude and
-Gemini, direct the work, and ship a job-ready portfolio. Live on Zero to
-Mastery.
+Gemini, direct the work, and ship a job-ready portfolio.
 
 **URL:** https://academy.zerotomastery.io/a/aff_s02b4247/external?affcode=441520_7lacw2wa
 
@@ -62,15 +77,15 @@ Mastery.
 
 ## Now Panel
 
-**Label:** Latest course
+**Label:** Course
 
 **Title:** The Claude Code Bootcamp: Design, Build, Test and Deploy with Claude
 
 **Blurb:** Master Claude Code and Claude Design to plan, build, test and
 deploy production-ready web apps — from backend architecture to motion-rich
-interfaces. Live on Zero to Mastery.
+interfaces.
 
-**URL:** https://zerotomastery.io/courses/claude-code-bootcamp/
+**URL:** https://academy.zerotomastery.io/a/aff_4h5z3gd7/external?affcode=441520_7lacw2wa
 
 **Link label:** View the course
 
