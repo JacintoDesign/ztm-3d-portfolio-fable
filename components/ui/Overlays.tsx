@@ -32,7 +32,7 @@ function About({ about }: { about: Content['about'] }) {
           </li>
         ))}
       </ol>
-      <div className="mt-7 grid gap-3 sm:grid-cols-2">
+      <div className="mt-7 grid gap-3">
         {about.courses.map((c) => (
           <a key={c.url} {...linkProps(c.url)} className="group rounded-xl border border-white/10 bg-white/[0.03] p-4 transition-colors hover:border-white/30">
             <p className={eyebrow}>{c.label}</p>
